@@ -1,0 +1,22 @@
+{
+  "gongyingshang": {
+    "qiyeId": "QY-GYS-001",
+    "gongyao": "MCowBQYDK2VwAyEAt2oGXc7iJfEvwAi7gXxKhxnvHCgZM5jInfmMm0Ld6Fk=",
+    "siyao": "MC4CAQAwBQYDK2VwBCIEIA0ewGMxgjeuO9wraIFvvvgksTXjOau/CyE7ls1Yp65t"
+  },
+  "wuliu": {
+    "qiyeId": "QY-WL-002",
+    "gongyao": "MCowBQYDK2VwAyEAJkbbU/amVZhH3P4l68UiPUyxPzvHkd3XTfM3rEVpvmY=",
+    "siyao": "MC4CAQAwBQYDK2VwBCIEIMhhk3rAi7L7NY1Fif0W9+h+nPTQ2aX0un9C2ysEGrwc"
+  },
+  "haiguan": {
+    "qiyeId": "QY-HG-003",
+    "gongyao": "MCowBQYDK2VwAyEA3u7gy4S2+O9E2PMdAQMdBIKsJXb1OldeUf0aABTkIFo=",
+    "siyao": "MC4CAQAwBQYDK2VwBCIEILvPEjlR3hruVdnlof7xDhi7mNW2uMLkkI7uWTGS5eLw"
+  },
+  "jianguan": {
+    "qiyeId": "QY-JG-004",
+    "gongyao": "MCowBQYDK2VwAyEAsULx7RuDrDu4sMmBlreP+j/K2HJ1yG/OybM4RbLg8+0=",
+    "siyao": "MC4CAQAwBQYDK2VwBCIEIOQ67Qyrb3Wjpjf9bwd871TuiYTwpc2KTeiO7ypacEjS"
+  }
+}

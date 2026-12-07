@@ -1,0 +1,25 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 运行时数据（链上账本 / 业务库，可随时重建）
+contracts/data/
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# 日志与临时目录
+*.log
+.npm-cache/
+_shots/
+_yanshi/
+_pylibs/
+_jietu_crops/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini

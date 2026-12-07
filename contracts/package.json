@@ -1,0 +1,26 @@
+{
+  "name": "ftp-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "自贸港跨境商品溯源与存证系统 —— 自研联盟链底层（区块、P2P、共识、签名、持久化）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "node:gongyingshang": "node ./index.js --juese gongyingshang --p2p 2727 --api 3001",
+    "node:wuliu": "node ./index.js --juese wuliu --p2p 2728 --api 3002 --peers 127.0.0.1:2727",
+    "node:haiguan": "node ./index.js --juese haiguan --p2p 2729 --api 3003 --peers 127.0.0.1:2727,127.0.0.1:2728",
+    "node:jianguan": "node ./index.js --juese jianguan --p2p 2730 --api 3004 --peers 127.0.0.1:2727,127.0.0.1:2728,127.0.0.1:2729",
+    "cluster": "node ./scripts/qidongJiqun.js",
+    "cli": "node ./cli/index.js",
+    "shuru": "node ./cli/shuruShangLian.js",
+    "miyao": "node ./scripts/shengchengMiYao.js",
+    "test": "node ./test/lian.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "gongyingshang": {
+    "juese": "gongyingshang",
+    "mingcheng": "海外供应商",
+    "qiyeId": "QY-GYS-001",
+    "qiyeMingcheng": "澳洲南岭乳业（墨尔本）有限公司",
+    "apiDizhi": "http://127.0.0.1:3001",
+    "p2pDuankou": 2727,
+    "yunxuHuanjie": [
+      "haiwai_caiji",
+      "chuchang_beian"
+    ],
+    "zhize": "负责海外采购/生产备案与出口报关备案",
+    "gongyao": "MCowBQYDK2VwAyEAt2oGXc7iJfEvwAi7gXxKhxnvHCgZM5jInfmMm0Ld6Fk=",
+    "gongyaoZhiwen": "84dae29224039bd6"
+  },
+  "wuliu": {
+    "juese": "wuliu",
+    "mingcheng": "保税物流",
+    "qiyeId": "QY-WL-002",
+    "qiyeMingcheng": "海口综保跨境物流有限公司",
+    "apiDizhi": "http://127.0.0.1:3002",
+    "p2pDuankou": 2728,
+    "yunxuHuanjie": [
+      "guoji_wuliu",
+      "baoshui_ruku",
+      "guonei_tihuo"
+    ],
+    "zhize": "负责国际干线运输、保税仓入库与国内配送提货",
+    "gongyao": "MCowBQYDK2VwAyEAJkbbU/amVZhH3P4l68UiPUyxPzvHkd3XTfM3rEVpvmY=",
+    "gongyaoZhiwen": "ebf504368dca87e6"
+  },
+  "haiguan": {
+    "juese": "haiguan",
+    "mingcheng": "自贸港海关",
+    "qiyeId": "QY-HG-003",
+    "qiyeMingcheng": "海口海关驻综合保税区办事处",
+    "apiDizhi": "http://127.0.0.1:3003",
+    "p2pDuankou": 2729,
+    "yunxuHuanjie": [
+      "haiguan_fangxing"
+    ],
+    "zhize": "负责查验、征税与放行",
+    "gongyao": "MCowBQYDK2VwAyEA3u7gy4S2+O9E2PMdAQMdBIKsJXb1OldeUf0aABTkIFo=",
+    "gongyaoZhiwen": "c4cf33a0719e33e6"
+  },
+  "jianguan": {
+    "juese": "jianguan",
+    "mingcheng": "口岸监管平台",
+    "qiyeId": "QY-JG-004",
+    "qiyeMingcheng": "海南自贸港口岸数字化监管中心",
+    "apiDizhi": "http://127.0.0.1:3004",
+    "p2pDuankou": 2730,
+    "yunxuHuanjie": [],
+    "zhize": "联盟观察/审计节点，负责全链校验、同步兜底与抽检存证",
+    "gongyao": "MCowBQYDK2VwAyEAsULx7RuDrDu4sMmBlreP+j/K2HJ1yG/OybM4RbLg8+0=",
+    "gongyaoZhiwen": "d366fe0ad30b4149"
+  }
+}

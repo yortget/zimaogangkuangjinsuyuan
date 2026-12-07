@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>自贸港跨境商品溯源与存证系统</title>
+    <link rel="stylesheet" href="./vendor/element-plus.css" />
+    <link rel="stylesheet" href="./src/theme.css" />
+</head>
+<body>
+    <div id="app">
+        <div class="qidong-jiazai">
+            <div class="qidong-logo">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" aria-hidden="true">
+                    <rect width="24" height="24" rx="0" fill="#0F6CBD" />
+                    <rect x="5" y="5" width="7.5" height="7.5" rx="0" fill="#FFFFFF" />
+                    <rect x="12.3" y="12.3" width="6.7" height="6.7" rx="0" stroke="#FFFFFF" stroke-width="1.6" />
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <script src="./vendor/vue.global.prod.js"></script>
+    <script src="./vendor/vue-router.global.prod.js"></script>
+    <script src="./vendor/element-plus.min.js"></script>
+    <script src="./vendor/element-plus-zh-cn.min.js"></script>
+    <script src="./vendor/echarts.min.js"></script>
+
+    <script>
+        // Deployed under /zimaogangkuangjinsuyuan/ the API lives on the same sub-path;
+        // when opened locally (http://127.0.0.1:8080) the old root /api behaviour is kept.
+        window.__FTP_API_JICHU__ = location.pathname.indexOf('/zimaogangkuangjinsuyuan') === 0
+            ? '/zimaogangkuangjinsuyuan/api'
+            : '';
+    </script>
+    <script src="./src/api.js"></script>
+    <script src="./src/qrcode.js"></script>
+    <script src="./src/ui.js"></script>
+    <script src="./src/visuals.js"></script>
+    <script src="./src/pages/denglu.js"></script>
+    <script src="./src/pages/gaishu.js"></script>
+    <script src="./src/pages/shangpin.js"></script>
+    <script src="./src/pages/shangliang.js"></script>
+    <script src="./src/pages/suyuan.js"></script>
+    <script src="./src/pages/cunzheng.js"></script>
+    <script src="./src/pages/qukuai.js"></script>
+    <script src="./src/pages/jiedian.js"></script>
+    <script src="./src/pages/rizhi.js"></script>
+    <script src="./src/pages/yanzheng.js"></script>
+    <script src="./src/app.js"></script>
+</body>
+</html>

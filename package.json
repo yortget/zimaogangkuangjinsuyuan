@@ -1,0 +1,25 @@
+{
+  "name": "ftp-suyuan-cunzheng",
+  "version": "1.0.0",
+  "private": true,
+  "description": "基于区块链的自贸港跨境商品溯源与存证系统（4 节点联盟链 + Node.js 后端 + Vue3 前端）",
+  "scripts": {
+    "start": "node scripts/qidongQuanbu.js",
+    "dev": "node scripts/qidongQuanbu.js",
+    "stop": "node scripts/tingzhiQuanbu.js",
+    "chain": "node contracts/scripts/qidongJiqun.js",
+    "backend": "node backend/src/server.js",
+    "frontend": "node frontend/server.js",
+    "seed": "node backend/scripts/seed.js",
+    "reset": "node backend/scripts/reset.js",
+    "check": "node backend/scripts/yanzhengXitong.js",
+    "test": "node contracts/test/lian.test.js",
+    "cli": "node contracts/cli/index.js",
+    "shuru": "node contracts/cli/shuruShangLian.js",
+    "miyao": "node contracts/scripts/shengchengMiYao.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT"
+}
