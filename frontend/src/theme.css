@@ -205,6 +205,12 @@ a:focus-visible,
     animation: fadeBreath 1.4s var(--ease-in-out) infinite;
 }
 
+.qidong-logo img {
+    display: block;
+    width: auto;
+    height: 72px;
+}
+
 @keyframes fadeBreath {
     0%, 100% { opacity: 0.45; }
     50% { opacity: 1; }
@@ -284,6 +290,8 @@ a:focus-visible,
 .pinpai-biaoshi {
     display: block;
     flex: 0 0 auto;
+    width: auto;
+    object-fit: contain;
 }
 
 .dingbu-daohang {

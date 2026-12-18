@@ -103,14 +103,10 @@
 
     const zujian = {};
 
-    // 品牌标识：直角方块内两枚首尾相接的区块（与全站 0px 几何体系一致）
+    // 品牌标识：使用三亚学院校徽，保持原图比例
     zujian.Biaoshi = {
         props: { daxiao: { type: [Number, String], default: 24 } },
-        template: `<svg class="pinpai-biaoshi" :width="daxiao" :height="daxiao" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect width="24" height="24" rx="0" fill="#0F6CBD" />
-            <rect x="5" y="5" width="7.5" height="7.5" rx="0" fill="#FFFFFF" />
-            <rect x="12.3" y="12.3" width="6.7" height="6.7" rx="0" stroke="#FFFFFF" stroke-width="1.6" />
-        </svg>`
+        template: `<img class="pinpai-biaoshi" src="./assets/sanyaxueyuan-logo.png" alt="三亚学院校徽" :style="{ height: daxiao + 'px' }" />`
     };
 
     zujian.Tubiao = {

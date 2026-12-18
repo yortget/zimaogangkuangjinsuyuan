@@ -24,6 +24,7 @@
                 <header class="dingbu">
                     <div class="dingbu-nei">
                         <a class="dingbu-pinpai" href="#/gaishu" aria-label="自贸港溯源存证 首页">
+                            <ftp-biaoshi :daxiao="26" />
                             <span>自贸港溯源存证</span>
                         </a>
 
